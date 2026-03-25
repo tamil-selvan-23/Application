@@ -19,13 +19,13 @@ The Job Application Portal is a web-based platform that allows job seekers to se
 📉 Recruiters struggle to manage applications efficiently
 😕 Existing portals are complex, cluttered, or non-responsive
 
-5. Existing Solutions
+3. Existing Solutions
 
 💻 LinkedIn Jobs – feature-rich but overwhelming
 🔎 Indeed / Monster – good search, limited tracking
 🏢 Company Career Pages – inconsistent UI/UX
 
-6. Proposed Solution
+4. Proposed Solution
 
 Develop a modern, responsive, and intuitive front-end for a Job Application Portal that:
 
@@ -35,7 +35,7 @@ Develop a modern, responsive, and intuitive front-end for a Job Application Port
 4.Implements real-time feedback on application status
 5.Integrates resume upload and profile management efficiently
 
-7 working :
+5 working :
 
 🚀 React.js Front-End Development – Job Application Portal
 Benefits of Using React.js for Front-End
@@ -47,7 +47,7 @@ Benefits of Using React.js for Front-End
 🛠 Large Ecosystem & Community – Access to rich libraries, tools, and support for rapid development.
 
 
-2.Backend – Basic Implementation for Job Portal
+6.Backend – Basic Implementation for Job Portal
 
 .Purpose: Handle API requests from React frontend, manage users, jobs, and applications.
 
@@ -74,7 +74,7 @@ Database – Basic Implementation
 
 Purpose: Store users, jobs, and applications.
 
-3.Technologies:
+Technologies:
 
 MongoDB (NoSQL, flexible, easy to use with Node.js via Mongoose)
 Optional: PostgreSQL or MySQL if you prefer SQL        my title is file upload app make the similar things i have been upload here in reference of my friends job portal applicat
